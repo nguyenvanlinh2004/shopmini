@@ -1,12 +1,10 @@
-import { Typography } from "@mui/material";
-import React from "react";
+import Layout from "./layouts/Layout";
 
 const App = () => {
   return (
-    <div className="text-amber-300">
-      App
-      <Typography></Typography>
-    </div>
+   <div>
+    <Layout/>
+   </div>
   );
 };
 

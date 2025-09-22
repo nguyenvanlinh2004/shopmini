@@ -4,7 +4,7 @@ import App from "../App";
 import Error401Page from "../app/(public)/error/Error401Page";
 import Error404Page from "../app/(public)/error/Error404Page";
 // import Signin from "../app/pages/sign-in/Signin";
-import Home from "../app/(control-panel)/pages/workspage/home/Home"
+import Home from "../app/(control-panel)/pages/workspage/home/Home";
 
 const configModules: Record<string, unknown> = import.meta.glob(
   "/src/app/**/*Route.tsx",
